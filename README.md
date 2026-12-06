@@ -17,3 +17,11 @@ To run the solution for the `n`th day, run:
 ```
 ./run.sh n
 ```
+
+## Get part two directions
+
+To update the `n`th day's DIRECTIONS.md for part two:
+
+```
+./update.sh n
+```
