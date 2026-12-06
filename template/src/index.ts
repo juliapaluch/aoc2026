@@ -5,14 +5,15 @@ async function getFileLines(filename: string): Promise<string[]>  {
 }
 
 function partOne(input: string[]): number {
-	return 0;	
+	let result = 0;
+	return result;	
 }
 
 function partTwo(input: string[]): number {
-	return 0;
+	let result = 0;
+	return result;	
 }
 
 let input: string[] = await getFileLines("input/input.txt");
-console.log(input);
 console.log(partOne(input));
 console.log(partTwo(input));
