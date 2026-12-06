@@ -1,6 +1,6 @@
 # Advent of Code 2026
 
-... in Javascript.
+... in Typescript.
 
 ## Starting each day
 

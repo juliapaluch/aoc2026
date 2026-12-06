@@ -6,4 +6,4 @@ else
 	dir="day$day"
 fi
 
-docker run --rm -v "$(pwd):/app" -w /app oven/bun:1 bun run "$dir/src/index.js"
+docker run --rm -v "$(pwd):/app" -w /app/$dir oven/bun:1 bun run "src/index.js"
