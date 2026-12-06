@@ -4,8 +4,16 @@
 
 ## Starting each day
 
-For the `n`th day, get your auth cookie from adventofcode.com and run:
+For the `n`th day, get your session cookie from adventofcode.com and run:
 
 ```
-AOC_SESSION=cookie ./create.sh n
+./create.sh n
+```
+
+## Running the solution
+
+To run the solution for the `n`th day, run:
+
+```
+./run.sh n
 ```
