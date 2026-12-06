@@ -4,7 +4,7 @@
 
 ## Starting each day
 
-For the `n`th day, get your session cookie from adventofcode.com and run:
+For the `n`th day, get your session cookie from adventofcode.com and set it as AOC_SESSION and run:
 
 ```
 ./create.sh n
@@ -20,7 +20,7 @@ To run the solution for the `n`th day, run:
 
 ## Get part two directions
 
-To update the `n`th day's DIRECTIONS.md for part two:
+To update the `n`th day's DIRECTIONS.md for part two, make sure AOC_SESSION is set and run:
 
 ```
 ./update.sh n

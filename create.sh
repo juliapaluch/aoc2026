@@ -6,10 +6,6 @@ else
 	dir="day$day"
 fi
 
-# get AOC session cookie
-echo "Enter your Advent of Code session cookie: "
-IFS= read -r AOC_SESSION
-
 # if dir already exists then exit
 if [ -d "$dir" ]; then
 	echo "$dir already exists, exiting"
