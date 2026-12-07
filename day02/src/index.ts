@@ -13,11 +13,10 @@ async function getFileLines(filename: string): Promise<string[]>  {
 	 ['v', 5]
  ])
 
-function partOne(input: string[]): number {
+ function getTotalDistance(program: string): number {
 	let result = 0;
 	let curPos = 0;
 	let nextPos = 0;
-	let program: string = input[0];
 	for (const inst of program) {
 		nextPos = Waypoints.get(inst);
 		if (nextPos <= curPos) { result += 6; }
@@ -25,6 +24,11 @@ function partOne(input: string[]): number {
 		curPos = nextPos;
 	}
 	return result;	
+ }
+
+function partOne(input: string[]): number {
+	let program: string = input[0];
+	return getTotalDistance(program);
 }
 
 function partTwo(input: string[]): number {
@@ -32,6 +36,6 @@ function partTwo(input: string[]): number {
 	return result;	
 }
 
-let input: string[] = await getFileLines("input/input2.txt");
+let input: string[] = await getFileLines("input/input.txt");
 console.log(partOne(input));
 console.log(partTwo(input));
