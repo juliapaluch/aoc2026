@@ -32,8 +32,11 @@ function partOne(input: string[]): number {
 }
 
 function partTwo(input: string[]): number {
-	let result = 0;
-	return result;	
+	let program: string = input[0];
+	let alphabet = "rvbgyo";
+	let optimized = [...program].sort((a, b) => alphabet.indexOf(a) - alphabet.indexOf(b)).join("");
+	console.log(optimized);
+	return getTotalDistance(optimized);	
 }
 
 let input: string[] = await getFileLines("input/input.txt");
